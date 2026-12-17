@@ -3,7 +3,7 @@
 #
 
 services:
-    helloworld-prod-nextjs-app:
+    helloworld-nextjs-app:
         image: node:22.23.4
         volumes:
             - ./app:/var/www/html
