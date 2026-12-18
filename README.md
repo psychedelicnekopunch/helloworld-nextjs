@@ -63,11 +63,11 @@ $ npm run pm2-staging-start
 $ cd /path/to/helloworld-nextjs/app
 
 # Production
-# pm2 reload helloworld-nextjs
+# pm2 reload helloworld-nextjs-prod
 $ npm run pm2-production-reload
 
 # Staging
-# pm2 reload helloworld-nextjs-staging
+# pm2 reload helloworld-nextjs-stg
 $ npm run pm2-staging-reload
 ```
 
@@ -78,11 +78,11 @@ $ npm run pm2-staging-reload
 $ cd /path/to/helloworld-nextjs/app
 
 # Production
-# pm2 stop helloworld-nextjs
+# pm2 stop helloworld-nextjs-prod
 $ npm run pm2-production-stop
 
 # Staging
-# pm2 stop helloworld-nextjs-staging
+# pm2 stop helloworld-nextjs-stg
 $ npm run pm2-staging-stop
 ```
 
@@ -93,11 +93,11 @@ $ npm run pm2-staging-stop
 $ cd /path/to/helloworld-nextjs/app
 
 # Production
-# pm2 delete helloworld-nextjs
+# pm2 delete helloworld-nextjs-prod
 $ npm run pm2-production-delete
 
 # Staging
-# pm2 delete helloworld-nextjs-staging
+# pm2 delete helloworld-nextjs-stg
 $ npm run pm2-staging-delete
 
 # 全削除
